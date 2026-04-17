@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صورتين</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#ffe6f0;
+overflow:hidden;
+}
+
+img{
+width:340px;
+max-width:90vw;
+border-radius:25px;
+cursor:pointer;
+transition:.4s;
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+</style>
+</head>
+<body>
+
+<img src="2(1).jpeg" id="pic">
+
+<script>
+const pic = document.getElementById("pic");
+
+pic.onclick = () => {
+pic.style.transform="scale(.8)";
+pic.style.opacity="0";
+
+setTimeout(()=>{
+pic.src="2(2).jpeg";
+pic.style.transform="scale(1)";
+pic.style.opacity="1";
+},400);
+};
+</script>
+
+</body>
+</html>
